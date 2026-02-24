@@ -84,4 +84,60 @@ Identificar componentes
 ---------------------------------------------------------------------------------------------------------------------------------------------
 ## Identificar componentes
 
+---------------------------------------------------------------------------------------------------------------------------------------------
+## Contratos das operações:
+
+Interface IUsuarioService
+- Operação: realizarLogin(email, senha)
+- Pré-condição:
+  - O e-mail informado não pode ser nulo e deve ter um formato válido.
+  - A senha informada não pode ser vazia.
+- Pós-condição:
+  - Usuário autenticado com sucesso e token de sessão gerado.
+  ou
+  - Mensagem de "Credenciais inválidas" retornada ao usuário.
+
+Interface ICatalogoService
+- Operação: verificarDisponibilidade(idItem)
+- Pré-condição:
+  - O identificador do item (idItem) deve ser válido e existir no banco de dados (Supabase).
+- Pós-condição:
+  - Retorna a quantidade em estoque (para vestuário) ou ingressos disponíveis do lote.
+  - Se não houver estoque, retorna o status de "Esgotado".
+
+Interface ICarrinhoService
+- Operação: adicionarItem(idItem, tipo, quantidade)
+- Pré-condição:
+  - O usuário deve estar autenticado no sistema.
+  - O item deve existir no catálogo.
+  - A quantidade em estoque/lote deve ser maior ou igual à quantidade solicitada.
+- Pós-condição:
+  - O item é adicionado à estrutura unificada do carrinho de compras.
+  - O valor total do carrinho é recalculado e atualizado.
+
+Interface IPagamentoService
+- Operação: processarPagamento(idPedido, dadosPagamento)
+- Pré-condição:
+  - O pedido (idPedido) deve existir e ter valor total maior que zero.
+  - Os dados de pagamento do cliente devem estar preenchidos.
+- Pós-condição:
+  - O pagamento é processado pela API do Stripe.
+  - O status do pedido é atualizado para "Aprovado" ou "Recusado" com base no retorno da API.
+
+Interface IEnvioService
+- Operação: registrarEnvio(idPedido, endereco)
+- Pré-condição:
+  - O pedido deve estar com o status de pagamento "Aprovado".
+  - O pedido deve conter itens do tipo "Vestuário" (produtos físicos).
+  - O endereço de entrega não pode ser nulo.
+- Pós-condição:
+  - O envio é registrado no sistema.
+  - O status do pedido muda para "Em separação/Preparando Envio".
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+## Modelagem das Dependências
+
+
+
+
 
