@@ -1,4 +1,4 @@
-Casos de uso
+## Casos de uso
 
 UC-02: Selecionar produtos
 Este caso de uso reflete a etapa onde o usuário escolhe os produtos, englobando tanto os ingressos para os shows quanto o vestuário temático.
@@ -28,7 +28,7 @@ Este caso de uso lida com a conclusão financeira do pedido, utilizando o gatewa
   4. O sistema atualiza o status do pedido e exibe uma mensagem de sucesso para o usuário.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-Interfaces do sistema
+## Interfaces do sistema
 
 <<interface>>
 Sistema ShowWear
@@ -82,6 +82,6 @@ IEnvioService
 Identificar componentes
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-Identificar componentes
+## Identificar componentes
 
 
