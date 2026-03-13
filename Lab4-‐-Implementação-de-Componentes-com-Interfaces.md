@@ -87,3 +87,20 @@ pip install streamlit
 
 #run no usuario
 streamlit run usuario.py
+```
+---
+# Telas
+## Login
+<img width="1515" height="509" alt="image" src="https://github.com/user-attachments/assets/d8574a17-8f50-4984-ae4f-1668194075b3" />
+
+## Cadastro
+<img width="1519" height="506" alt="image" src="https://github.com/user-attachments/assets/bde6e311-2ee6-47c0-9e77-5f7199f08071" />
+
+## Pós Login
+<img width="1511" height="502" alt="image" src="https://github.com/user-attachments/assets/aa3ee364-5d27-4b06-86fc-dba3e55639fe" />
+
+## Catálogo
+<img width="1515" height="508" alt="image" src="https://github.com/user-attachments/assets/bb3c877e-0a52-4d6d-8b28-5b1ef5f80a96" />
+<img width="1519" height="510" alt="image" src="https://github.com/user-attachments/assets/91ab703c-4ae6-4b66-bb13-301f7b3134bc" />
+<img width="1514" height="505" alt="image" src="https://github.com/user-attachments/assets/119f95cb-9e7c-4775-b67d-e7c28793fa05" />
+<img width="1518" height="505" alt="image" src="https://github.com/user-attachments/assets/b737d6b3-bbf9-4b2d-a2af-c9144e2738da" />
