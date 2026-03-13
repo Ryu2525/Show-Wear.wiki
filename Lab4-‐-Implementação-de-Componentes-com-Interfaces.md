@@ -82,4 +82,8 @@ De forma geral, o processo de execução consiste nas seguintes etapas:
 Como a aplicação foi desenvolvida com interface em **Streamlit**, a execução pode ser realizada a partir do arquivo principal do componente de usuário com um comando semelhante ao seguinte:
 
 ```bash
+#instalar o streamlit na maquina
+pip install streamlit
+
+#run no usuario
 streamlit run usuario.py
